@@ -15,5 +15,6 @@ print(name.startswith("hello"))
 print(name.endswith("programming"))
 print("123".isdigit())
 print("Hello".isalpha())
-print("Hello123".isalnum())
-print(name.index("is"))
+print("Hello123".isalnum());
+print(name.index("is"));
+print("N" in name, " exists in name")
