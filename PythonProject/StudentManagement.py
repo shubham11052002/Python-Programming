@@ -123,7 +123,7 @@ def delete_student():
         for student in students:
             if student["roll"] == roll:
                 students.remove(student)
-                print("Student deleted successfully!")
+                print("Congeats Student deleted successfully!")
                 return
 
         print("Student not found!")
@@ -164,4 +164,4 @@ while True:
             print("Invalid choice!")
 
     except ValueError:
-        print("Enter a valid menu choice!")
+        print("Enter a valid menu choice for continue!")
